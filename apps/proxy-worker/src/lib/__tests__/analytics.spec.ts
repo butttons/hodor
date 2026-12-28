@@ -121,11 +121,11 @@ describe("auditAdminCall()", () => {
         method: "POST",
         path: "/_/keys",
         status: 201,
-        detail: "zm-paseo",
+        detail: "ci-runner",
       },
     });
     expect(points).toHaveLength(1);
-    expect((points[0] as { blobs: string[] }).blobs[3]).toBe("zm-paseo");
+    expect((points[0] as { blobs: string[] }).blobs[3]).toBe("ci-runner");
   });
 
   it("no-ops without a binding", async () => {

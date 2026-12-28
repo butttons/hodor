@@ -1,5 +1,5 @@
 /**
- * Shared router factory + central context typing (cf-mono / feedr convention).
+ * Shared router factory + central context typing.
  * @module
  */
 import { Hono } from "hono";
